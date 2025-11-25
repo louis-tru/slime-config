@@ -1,0 +1,37 @@
+{
+  "compileOnSave": true,
+  "compilerOptions": {
+    "noEmitHelpers": true,
+    "module": "commonjs",
+    "target": "ES2018",
+    "moduleResolution": "node",
+    "sourceMap": false,
+    "outDir": "out/build",
+    "rootDir": ".",
+    "baseUrl": ".",
+    "declaration": false,
+    "alwaysStrict": true,
+    "allowJs": true,
+    "checkJs": false,
+    "strict": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "strictNullChecks": true,
+    "strictPropertyInitialization": false,
+    "emitDecoratorMetadata": false,
+    "experimentalDecorators": true,
+    "removeComments": true,
+    "jsx": "react",
+    "jsxFactory": "Jsx",
+  },
+  "include": [
+    "**/*"
+  ],
+  "exclude": [
+    "psd",
+    "out",
+    ".git",
+    "project",
+    "node_modules"
+  ]
+}

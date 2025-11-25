@@ -1,0 +1,6 @@
+{
+  "name": "slime-config",
+	"scripts": {
+		"build": "tsc && node ./_.js"
+	}
+}
