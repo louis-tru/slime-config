@@ -1,7 +1,7 @@
 .vscode
 *.DS_Store
 node_modules
-out
+out/build
 project/ios/slimeblock.xcodeproj/xcuserdata
 project/ios/slimeblock.xcodeproj/xcshareddata
 project/ios/slimeblock.xcodeproj/project.xcworkspace

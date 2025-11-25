@@ -1,0 +1,289 @@
+{
+  "name": "关卡名称",
+  "description": "关卡描述",
+  "block": {
+    "style": 0,
+    "initialSpeed": 1,
+    "speedCap": 1,
+    "speedRamp": 0,
+    "slimeBlockRandomRatioFactor": 0.111,
+    "slimeBlockRandomRatioMin": 0.3,
+    "initialDifficulty": 0,
+    "difficultyCap": 1,
+    "difficultyRamp": 0,
+    "initialGarbageLines": 4,
+    "initialGarbageBlocksRatio": 0.5,
+    "initialGarbageBlocksSlimeRatio": 0.2
+  },
+  "enemyBase": {
+    "type": "tower0",
+    "hp": 500,
+    "atk": 0,
+    "defense": 0,
+    "defenseWindow": 1,
+    "attackSpeed": 1,
+    "attackInterval": 0.3,
+    "hitStagger": 0.25,
+    "hitStaggerMax": 0.8,
+    "hateAdd": 10,
+    "hateDecay": 1,
+    "moveSpeed": 0,
+    "rewardCoin": 1,
+    "superArmor": true
+  },
+  "enemiesAttacks": [
+    {
+      "roles": [
+        {
+          "type": [
+            "enemy01"
+          ],
+          "hp": [
+            3,
+            4
+          ],
+          "atk": [
+            1
+          ],
+          "defense": [
+            0.1,
+            0.2
+          ],
+          "defenseWindow": [
+            1
+          ],
+          "attackSpeed": [
+            1,
+            1.2
+          ],
+          "attackInterval": [
+            0.2,
+            0.4
+          ],
+          "hitStagger": [
+            0.2,
+            0.3
+          ],
+          "hitStaggerMax": [
+            0.5,
+            0.8
+          ],
+          "hateAdd": [
+            8,
+            12
+          ],
+          "hateDecay": [
+            1
+          ],
+          "moveSpeed": [
+            70,
+            110
+          ],
+          "rewardCoin": [],
+          "scale": 1,
+          "weight": 1
+        }
+      ],
+      "boss": [],
+      "startInterval": 15,
+      "spawnInterval": 5,
+      "triggerAtHpPercent": 0,
+      "count": 8
+    },
+    {
+      "roles": [
+        {
+          "type": [
+            "enemy01"
+          ],
+          "hp": [
+            3,
+            4
+          ],
+          "atk": [
+            1
+          ],
+          "defense": [
+            0.1,
+            0.2
+          ],
+          "defenseWindow": [
+            1
+          ],
+          "attackSpeed": [
+            1,
+            1.2
+          ],
+          "attackInterval": [
+            0.2,
+            0.4
+          ],
+          "hitStagger": [
+            0.2,
+            0.3
+          ],
+          "hitStaggerMax": [
+            0.5,
+            0.8
+          ],
+          "hateAdd": [
+            8,
+            12
+          ],
+          "hateDecay": [
+            1
+          ],
+          "moveSpeed": [
+            70,
+            110
+          ],
+          "rewardCoin": [],
+          "scale": 1,
+          "weight": 1
+        }
+      ],
+      "boss": [],
+      "startInterval": 0,
+      "spawnInterval": 5,
+      "triggerAtHpPercent": 0,
+      "count": 8
+    },
+    {
+      "roles": [
+        {
+          "type": [
+            "enemy01"
+          ],
+          "hp": [
+            3,
+            4
+          ],
+          "atk": [
+            1
+          ],
+          "defense": [
+            0.1,
+            0.2
+          ],
+          "defenseWindow": [
+            1
+          ],
+          "attackSpeed": [
+            1,
+            1.2
+          ],
+          "attackInterval": [
+            0.2,
+            0.4
+          ],
+          "hitStagger": [
+            0.2,
+            0.3
+          ],
+          "hitStaggerMax": [
+            0.5,
+            0.8
+          ],
+          "hateAdd": [
+            8,
+            12
+          ],
+          "hateDecay": [
+            1
+          ],
+          "moveSpeed": [
+            70,
+            110
+          ],
+          "rewardCoin": [],
+          "scale": 1,
+          "weight": 1
+        }
+      ],
+      "boss": [],
+      "startInterval": 0,
+      "spawnInterval": 5,
+      "triggerAtHpPercent": 0,
+      "count": 8
+    }
+  ],
+  "allyBase": {
+    "type": "tower0",
+    "hp": 500,
+    "atk": 0,
+    "defense": 0,
+    "defenseWindow": 1,
+    "attackSpeed": 1,
+    "attackInterval": 0.3,
+    "hitStagger": 0.25,
+    "hitStaggerMax": 0.8,
+    "hateAdd": 10,
+    "hateDecay": 1,
+    "moveSpeed": 0,
+    "rewardCoin": 1,
+    "superArmor": true
+  },
+  "allyAttacks": [
+    {
+      "roles": [
+        {
+          "type": [
+            "enemy01"
+          ],
+          "hp": [
+            3,
+            4
+          ],
+          "atk": [
+            1
+          ],
+          "defense": [
+            0.1,
+            0.2
+          ],
+          "defenseWindow": [
+            1
+          ],
+          "attackSpeed": [
+            1,
+            1.2
+          ],
+          "attackInterval": [
+            0.2,
+            0.4
+          ],
+          "hitStagger": [
+            0.2,
+            0.3
+          ],
+          "hitStaggerMax": [
+            0.5,
+            0.8
+          ],
+          "hateAdd": [
+            8,
+            12
+          ],
+          "hateDecay": [
+            1
+          ],
+          "moveSpeed": [
+            70,
+            110
+          ],
+          "rewardCoin": [],
+          "scale": 1,
+          "weight": 1
+        }
+      ],
+      "boss": [],
+      "startInterval": 15,
+      "spawnInterval": 5,
+      "triggerAtHpPercent": 0,
+      "count": 8
+    }
+  ],
+  "attackJitter": 0.06,
+  "damageJitter": 0.1,
+  "rewards": []
+}
